@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>US Geografi - Smart Study</title>
+<style>
+body {font-family: Arial; margin: 20px; background:#f5f7fa;}
+h1,h2 {color:#2c3e50;}
+.card {background:white; padding:15px; margin:10px 0; border-radius:10px; box-shadow:0 2px 5px rgba(0,0,0,0.1);}
+button {padding:8px 12px; border:none; background:#3498db; color:white; border-radius:5px; cursor:pointer;}
+.hidden {display:none;}
+</style>
+</head>
+
+<body>
+
+<h1>🌍 US Geografi - Smart Study</h1>
+
+<!-- RINGKASAN -->
+<h2>📌 Ringkasan Cepat</h2>
+
+<div class="card">
+<h3>1. Revolusi Industri</h3>
+<ul>
+<li>Perubahan dari tenaga manusia → mesin</li>
+<li>Dimulai di Inggris (abad 18)</li>
+<li>Dampak: urbanisasi, polusi, ekonomi meningkat</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>2. Konsep Wilayah & Tata Ruang</h3>
+<ul>
+<li>Wilayah = area dengan karakter tertentu</li>
+<li>Tata ruang = pengaturan penggunaan lahan</li>
+<li>Tujuan: efisiensi & keseimbangan lingkungan</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>3. Desa vs Kota</h3>
+<ul>
+<li>Desa: agraris, sosial erat, penduduk sedikit</li>
+<li>Kota: industri, padat, modern</li>
+<li>Urbanisasi = perpindahan desa → kota</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>4. Negara Maju vs Berkembang</h3>
+<ul>
+<li>Maju: teknologi tinggi, ekonomi stabil</li>
+<li>Berkembang: masih berkembang, pendapatan rendah</li>
+<li>Indikator: GDP, pendidikan, kesehatan</li>
+</ul>
+</div>
+
+<!-- FLASHCARD -->
+<h2>🧠 Flashcard (Klik untuk jawab)</h2>
+
+<div class="card">
+<p><b>Apa itu Urbanisasi?</b></p>
+<button onclick="toggle('a1')">Show Answer</button>
+<p id="a1" class="hidden">Perpindahan penduduk dari desa ke kota</p>
+</div>
+
+<div class="card">
+<p><b>Apa itu Tata Ruang?</b></p>
+<button onclick="toggle('a2')">Show Answer</button>
+<p id="a2" class="hidden">Pengaturan penggunaan lahan agar efisien</p>
+</div>
+
+<div class="card">
+<p><b>Ciri Negara Maju?</b></p>
+<button onclick="toggle('a3')">Show Answer</button>
+<p id="a3" class="hidden">Ekonomi stabil & teknologi tinggi</p>
+</div>
+
+<!-- QUIZ -->
+<h2>🎯 Quiz</h2>
+
+<div class="card">
+<p>1. Revolusi industri pertama terjadi di?</p>
+<button onclick="check(this,true)">Inggris</button>
+<button onclick="check(this,false)">Jepang</button>
+<button onclick="check(this,false)">Indonesia</button>
+</div>
+
+<div class="card">
+<p>2. Urbanisasi adalah?</p>
+<button onclick="check(this,false)">Kelahiran</button>
+<button onclick="check(this,true)">Perpindahan desa ke kota</button>
+<button onclick="check(this,false)">Perdagangan</button>
+</div>
+
+<div class="card">
+<p>3. Negara maju memiliki?</p>
+<button onclick="check(this,true)">Teknologi tinggi</button>
+<button onclick="check(this,false)">Pendapatan rendah</button>
+<button onclick="check(this,false)">SDM rendah</button>
+</div>
+
+<script>
+function toggle(id){
+let el = document.getElementById(id);
+el.classList.toggle("hidden");
+}
+
+function check(btn,correct){
+if(correct){
+btn.style.background="green";
+alert("Benar!");
+}else{
+btn.style.background="red";
+alert("Salah!");
+}
+}
+</script>
+
+</body>
+</html>
