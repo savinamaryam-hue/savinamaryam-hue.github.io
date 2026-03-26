@@ -22,18 +22,26 @@ button {padding:8px 12px; border:none; background:#3498db; color:white; border-r
 <div class="card">
 <h3>1. Revolusi Industri</h3>
 <ul>
-<li>Perubahan dari tenaga manusia → mesin</li>
+<li>Perubahan besar dari tenaga manusia → mesin</li>
 <li>Dimulai di Inggris (abad 18)</li>
 <li>Dampak: urbanisasi, polusi, ekonomi meningkat</li>
+<li>Penyebab: penemuan mesin uap, kebutuhan produksi massal</li>
+<li>Dampak positif: ekonomi meningkat, teknologi berkembang</li>
+<li>Dampak negatif: polusi, kesenjangan sosial</li>
+<li>Contoh: pabrik tekstil, mesin uap</li>
 </ul>
 </div>
 
 <div class="card">
 <h3>2. Konsep Wilayah & Tata Ruang</h3>
 <ul>
-<li>Wilayah = area dengan karakter tertentu</li>
+<li>Wilayah = area dengan ciri tertentu</li>
+<li>Jenis wilayah:
+  - Formal (ciri sama, contoh: wilayah iklim)
+  - Fungsional (berdasarkan aktivitas, contoh: kota)</li>
 <li>Tata ruang = pengaturan penggunaan lahan</li>
-<li>Tujuan: efisiensi & keseimbangan lingkungan</li>
+<li>Tujuan: efisiensi, keseimbangan lingkungan</li>
+<li>Contoh: zona industri, permukiman, pertanian</li>
 </ul>
 </div>
 
@@ -47,7 +55,23 @@ button {padding:8px 12px; border:none; background:#3498db; color:white; border-r
 </div>
 
 <div class="card">
-<h3>4. Negara Maju vs Berkembang</h3>
+<h3>4. Desa dan Kota</h3>
+<ul>
+<li>Desa:
+  - Penduduk sedikit
+  - Mata pencaharian agraris
+  - Hubungan sosial erat</li>
+<li>Kota:
+  - Penduduk padat
+  - Banyak industri & jasa
+  - Gaya hidup modern</li>
+<li>Urbanisasi = perpindahan desa → kota</li>
+<li>Dampak urbanisasi: kemacetan, pengangguran</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>5. Negara Maju dan Berkembang</h3>
 <ul>
 <li>Maju: teknologi tinggi, ekonomi stabil</li>
 <li>Berkembang: masih berkembang, pendapatan rendah</li>
@@ -57,6 +81,18 @@ button {padding:8px 12px; border:none; background:#3498db; color:white; border-r
 
 <!-- FLASHCARD -->
 <h2>🧠 Flashcard (Klik untuk jawab)</h2>
+
+<div class="card">
+<p><b>Apa itu wilayah formal?</b></p>
+<button onclick="toggle('a4')">Show Answer</button>
+<p id="a4" class="hidden">Wilayah dengan ciri yang sama</p>
+</div>
+
+<div class="card">
+<p><b>Apa penyebab revolusi industri?</b></p>
+<button onclick="toggle('a5')">Show Answer</button>
+<p id="a5" class="hidden">Penemuan mesin dan kebutuhan produksi massal</p>
+</div>
 
 <div class="card">
 <p><b>Apa itu Urbanisasi?</b></p>
@@ -98,6 +134,20 @@ button {padding:8px 12px; border:none; background:#3498db; color:white; border-r
 <button onclick="check(this,true)">Teknologi tinggi</button>
 <button onclick="check(this,false)">Pendapatan rendah</button>
 <button onclick="check(this,false)">SDM rendah</button>
+</div>
+
+<div class="card">
+<p>4. Contoh wilayah formal adalah?</p>
+<button onclick="check(this,true)">Wilayah iklim</button>
+<button onclick="check(this,false)">Pasar</button>
+<button onclick="check(this,false)">Terminal</button>
+</div>
+
+<div class="card">
+<p>5. Dampak negatif urbanisasi?</p>
+<button onclick="check(this,true)">Kemacetan</button>
+<button onclick="check(this,false)">Panen meningkat</button>
+<button onclick="check(this,false)">Udara bersih</button>
 </div>
 
 <script>
